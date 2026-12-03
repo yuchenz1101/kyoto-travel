@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f45b16"><title>京阪 7 天 6 夜｜冬の旅</title>
+<style>
+:root{--navy:#20264b;--orange:#ff8150;--yellow:#ffe500;--cream:#f6f0df;--paper:#fffefa;--muted:#77736b;--line:#e9dfca;--blue:#26345e;--green:#20264b}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--navy);font-family:"源泉圓體月","源泉圓體","GenSenRounded TW","GenSenRounded JP","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.55}
+button{font:inherit;cursor:pointer}.hero{padding:26px 18px 22px;background:#fff8e8;border-bottom:5px solid var(--orange)}.hero .eyebrow{color:#c24e2b}.hero h1{color:#20264b}.hero .pill{background:#fff;border-color:#e9dfca;color:#20264b}
+.wrap{max-width:980px;margin:auto}.eyebrow{font-size:.78rem;font-weight:900;letter-spacing:.13em;color:#a63d0b}h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15;margin:7px 0;color:var(--navy)}.sub{font-weight:800;color:#45536b}.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.pill{background:white;border:1px solid #e8d4bb;border-radius:99px;padding:7px 12px;font-size:.84rem;font-weight:850}
+.navbox{position:sticky;top:0;z-index:5;background:#fffaf0ed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}nav{max-width:980px;margin:auto;padding:9px 12px;display:grid;grid-template-columns:repeat(6,1fr);gap:7px}nav button{border:1px solid transparent;background:transparent;border-radius:15px;color:#20264b;padding:8px 3px;font-weight:850;min-height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}nav button svg{display:block;width:27px;height:27px;margin:auto;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}nav button .nav-label{font-size:.78rem;line-height:1.2;white-space:nowrap}nav button.active{background:#fff0df;border-color:#ffd0b7;color:#20264b}nav button.active svg{stroke:#ff8150}
+main{max-width:980px;margin:22px auto 50px;padding:0 14px}.page{display:none}.page.active{display:block}.head{margin:0 2px 16px}.head h2{font-size:1.65rem;margin:0}.head p{margin:3px 0;color:var(--muted);font-weight:650}
+.panel,.card{background:var(--paper);border:1px solid #e9dfca;border-radius:20px;padding:18px;margin:14px 0;box-shadow:0 5px 16px #49351b0c}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.card h3{margin:0 0 7px;font-size:1.05rem}.card p{margin:5px 0;color:var(--muted)}.stat{background:#20264b;color:white;border-radius:18px;padding:17px}.stat b{color:#ffe500}.stat b{display:block;font-size:1.35rem}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;margin:15px 0}.day{border:1px solid #e9dfca;border-radius:14px;background:#fffefa;color:#20264b;padding:10px 4px;font-weight:900}.day b,.day small{display:block}.day small{font-size:.72rem}.day.active{background:#20264b;color:#fff;border-color:#20264b}
+.dayhead{display:flex;gap:12px;align-items:center;margin-bottom:16px}.daybadge{background:#ffe500;color:#20264b;border-radius:12px;padding:8px 13px;font-size:1.25rem;font-weight:1000}.dayhead h3{margin:0;font-size:1.45rem;letter-spacing:.01em}.dayhead p{margin:2px 0;color:var(--muted)}
+.timeline{border-left:2px dashed #cbd8c9;margin:8px 0 0 20px;padding-left:28px}.event{position:relative;display:block;margin:0 0 16px;align-items:start}.event:before{content:"";position:absolute;left:-43px;top:18px;width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid #e1e9df;box-shadow:0 3px 9px #173d2b12}.time{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-width:100px;background:#edf2e9;border-radius:10px;padding:6px 11px;font-size:.9rem;font-weight:900;white-space:nowrap;line-height:1.25;color:#365843}.event h4{margin:0;font-size:1.1rem;text-align:left;color:#173d2b}.event p{margin:5px 0;color:var(--muted);font-size:.94rem;text-align:left}.trans{display:inline-block;background:#f0f4ee;color:#365843;border:1px solid #dfe8dc;border-radius:9px;padding:5px 9px;font-size:.82rem;font-weight:800;margin-top:8px;text-align:left}
+.tag{display:inline-block;padding:3px 8px;border-radius:99px;font-size:.74rem;font-weight:950;margin-left:5px}.ok{background:#e1f2e7;color:#155c3d;border:1px solid #abd4b8}.buy{background:#e6eff9;color:#174a78;border:1px solid #b9cde2}.wait{background:#fff0bf;color:#604800;border:1px solid #e4c55c}
+.notice{background:#fff0df;border-left:4px solid #ff8150;padding:12px 14px;border-radius:12px;font-weight:750;margin:12px 0}.notice.blue{background:#eaf2f8;border-color:var(--blue)}
+a{color:var(--blue);font-weight:850}.place-link{color:#20264b;text-decoration:none;border-bottom:1px dotted #c9bca7}.place-link:hover{color:var(--orange-dark);border-bottom-style:solid}.checklist{list-style:none;padding:0}.checklist li{padding:9px 0;border-bottom:1px solid var(--line)}label{display:flex;gap:9px;font-weight:750}input[type=checkbox]{width:19px;height:19px;accent-color:var(--orange);flex:none}
+.route{font-weight:900}.arrow{color:var(--orange);padding:0 8px}.muted{color:var(--muted)}.foot{text-align:center;color:var(--muted);font-size:.8rem;padding:20px}
+@media(max-width:680px){nav{grid-template-columns:repeat(3,1fr)}nav button{min-height:60px;font-size:.8rem}.grid,.grid3{grid-template-columns:1fr}.days{grid-template-columns:repeat(4,1fr)}.event{grid-template-columns:1fr;gap:7px}.time{justify-self:center;min-width:108px}.panel,.card{padding:16px}}
+
+/* Card itinerary layout */
+.day-summary{background:#20264b;color:#fff;border-radius:22px;padding:21px 20px 17px;margin:14px 0 22px;box-shadow:0 8px 20px #20264b1c}
+.summary-top{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.summary-kicker{font-size:.78rem;font-weight:900;letter-spacing:.12em;color:#ffe500}
+.day-summary h3{font-size:1.35rem;line-height:1.35;margin:7px 0 4px;color:#ffe500}
+.day-summary p{margin:0;color:#e4eee5;font-size:.96rem}
+.summary-stamp{background:#ff8150;color:#20264b;border-radius:12px;padding:9px 12px;font-weight:950;font-size:.9rem;white-space:nowrap}
+.summary-metrics{display:flex;gap:18px;flex-wrap:wrap;border-top:1px solid #497257;margin-top:17px;padding-top:13px;color:#e5efe4;font-size:.84rem;font-weight:750}
+.summary-metrics b{color:#ffe500;font-size:1.1rem;margin-right:4px}
+.activity-list{display:flex;flex-direction:column;gap:12px}
+.activity-card{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr);align-items:start;gap:10px;background:#fff;border:1px solid #e9dfca;border-radius:19px;padding:13px 13px 14px;box-shadow:0 4px 13px #49351b0a}
+.activity-icon{width:38px;height:38px;flex:0 0 38px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#fff3e9;color:#20264b;border:1px solid #f2dfce}
+.activity-icon svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.activity-body{flex:1;min-width:0}
+.activity-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.activity-top h4{font-size:1.04rem;line-height:1.4;margin:2px 0 5px;min-width:0}
+.activity-top .time{flex:0 0 auto;margin:0;background:#fff0df;color:#20264b;font-size:.82rem;padding:6px 9px;min-width:0}
+.activity-body p{font-size:.9rem;color:#77736b;margin:2px 0;line-height:1.5}
+.activity-body .trans{font-size:.78rem;padding:5px 8px;margin-top:7px;background:#fff7ed;border-color:#f1dfc9;color:#51463c}
+#dayview>.panel{background:transparent;border:0;box-shadow:none;padding:0;margin:0}
+#dayview .dayhead{display:none}
+@media(max-width:680px){
+ .day-summary{padding:19px 18px 16px;border-radius:22px}
+ .day-summary h3{font-size:1.2rem}
+ .summary-metrics{gap:12px;font-size:.78rem}
+ .activity-card{padding:13px 12px;gap:10px;border-radius:18px}
+ .activity-icon{width:38px;height:38px;flex-basis:38px}
+ .activity-icon svg{width:23px;height:23px}
+ .activity-top{display:block}
+ .activity-top .time{display:table;margin:0 0 7px;font-size:.8rem}
+ .activity-top h4{font-size:1rem;margin-bottom:7px}
+ .activity-body p{font-size:.88rem}
+}
+
+</style></head>
+<body>
+<header class="hero"><div class="wrap"><div class="eyebrow">WINTER TRAVEL · 2026</div><h1>京阪 7 天 6 夜</h1><div class="sub">Kyoto × Osaka Travel Plan</div><div class="meta"><span class="pill">📅 2026.12.22（二）— 12.28（一）</span><span class="pill">✈️ 中華航空 CI0156／CI0153</span><span class="pill">🏨 京都 2 晚・大阪 4 晚</span></div></div></header>
+<div class="navbox"><nav aria-label="主要分頁">
+<button class="active" data-page="overview" aria-label="行程總覽" title="行程總覽"><svg viewBox="0 0 48 48"><rect x="7" y="9" width="34" height="32" rx="4"/><path d="M15 5v9M33 5v9M7 18h34M15 25h5M27 25h5M15 33h5M27 33h5"/></svg><span class="nav-label">行程總覽</span></button>
+<button data-page="daily" aria-label="每日行程" title="每日行程"><svg viewBox="0 0 48 48"><path d="M24 43S8 26 8 18a16 16 0 1 1 32 0c0 8-16 25-16 25Z"/><circle cx="24" cy="18" r="6"/></svg><span class="nav-label">每日行程</span></button>
+<button data-page="hotel" aria-label="住宿資訊" title="住宿資訊"><svg viewBox="0 0 48 48"><path d="M5 37V13M5 29h38v8M9 29v-9h12a7 7 0 0 1 7 7v2M28 29v-8h9a6 6 0 0 1 6 6v2"/></svg><span class="nav-label">住宿資訊</span></button>
+<button data-page="transport" aria-label="交通票券" title="交通票券"><svg viewBox="0 0 48 48"><rect x="9" y="5" width="30" height="36" rx="10"/><path d="M9 27h30M16 13h.1M32 13h.1M16 34h.1M32 34h.1M15 45l5-4M33 45l-5-4"/></svg><span class="nav-label">交通票券</span></button>
+<button data-page="food" aria-label="美食預約" title="美食預約"><svg viewBox="0 0 48 48"><path d="M11 5v14M7 5v9a4 4 0 0 0 8 0V5M11 19v24M29 5v38M29 5c8 5 11 13 0 20"/></svg><span class="nav-label">美食預約</span></button>
+<button data-page="notes" aria-label="備忘清單" title="備忘清單"><svg viewBox="0 0 48 48"><rect x="9" y="8" width="30" height="35" rx="4"/><path d="M18 8V5h12v6H18zM16 23l4 4 9-10M16 34h16"/></svg><span class="nav-label">備忘清單</span></button>
+</nav></div>
+<main>
+<section id="overview" class="page active"><div class="head"><h2>旅程總覽</h2><p>七天路線與重要資訊，快速掌握。</p></div>
+<div class="grid3"><div class="stat">去程航班<b>08:05</b><small>12/22 桃園 → 關西</small></div><div class="stat">回程航班<b>14:30</b><small>12/28 關西 → 桃園</small></div><div class="stat">住宿安排<b>2＋4 晚</b><small>京都 2 晚／大阪 4 晚</small></div></div>
+<div class="grid">
+<div class="card"><h3>D1｜12.22 TUE 京都</h3><p>關西機場・伏見稻荷・四条烏丸</p></div><div class="card"><h3>D2｜12.23 WED 嵐山</h3><p>小火車・竹林・天龍寺・下鴨神社・祇園</p></div>
+<div class="card"><h3>D3｜12.24 THU 京都→大阪</h3><p>二年坂・清水寺・御金神社・空蝉亭・護王神社</p></div><div class="card"><h3>D4｜12.25 FRI 大阪</h3><p>勝尾寺・梅田・天王寺</p></div>
+<div class="card"><h3>D5｜12.26 SAT 大阪</h3><p>心齋橋・牛舌檸檬・梅田購物</p></div><div class="card"><h3>D6｜12.27 SUN 自由日</h3><p>不安排固定景點，保留彈性。</p></div>
+<div class="card"><h3>D7｜12.28 MON 回程</h3><p>南海 Rapi:t・關西機場・返台</p></div></div>
+
+</section>
+<section id="daily" class="page"><div class="head"><h2>每日行程</h2><p>選日期查看當天時間、地點及交通。</p></div><div class="days" id="daytabs"></div><div id="dayview"></div></section>
+<section id="hotel" class="page"><div class="head"><h2>住宿資訊</h2><p>飯店地址、入住日期與行李安排。</p></div><div class="grid">
+<div class="card"><h3>🏨 VIA INN 京都站八條口</h3><p><b>入住：</b>12/22（二）｜<b>退房：</b>12/24（四）</p><p>京都市南區東九條上殿田町44-1</p><p>京都站步行約 3–5 分鐘。</p><a target="_blank" href="https://www.google.com/maps/search/?api=1&query=VIA+INN+Kyoto+Station+Hachijoguchi">Google Maps 導航 ↗</a></div>
+<div class="card"><h3>🏨 VIA INN PRIME 心齋橋四橋</h3><p><b>入住：</b>12/24（四）｜<b>退房：</b>12/28（一）</p><p>大阪市西區新町1丁目5-10</p><p>四ツ橋站附近，可步行前往心齋橋商圈。</p><a target="_blank" href="https://www.google.com/maps/search/?api=1&query=VIA+INN+PRIME+Shinsaibashi+Yotsubashi">Google Maps 導航 ↗</a></div></div>
+</section>
+<section id="transport" class="page"><div class="head"><h2>交通票券</h2><p>已購票、目標班次與待確認交通。</p></div>
+<div class="grid">
+<div class="card"><h3>✈️ 去程 CI0156 <span class="tag ok">已確認</span></h3><p class="route">桃園 TPE <span class="arrow">→</span> 關西 KIX</p><p>12/22 08:05 起飛，11:35 抵達。</p></div>
+<div class="card"><h3>✈️ 回程 CI0153 <span class="tag ok">已確認</span></h3><p class="route">關西 KIX <span class="arrow">→</span> 桃園 TPE</p><p>12/28 14:30 起飛，16:50 抵達。</p></div>
+<div class="card"><h3>12/22 HARUKA 26 <span class="tag buy">KKday 已購票</span></h3><p>關西機場 → 京都站；目標 13:14 出發、約 14:34 抵達；車程約 80 分鐘。實際依票券及現場資訊。</p></div>
+<div class="card"><h3>12/23 嵯峨野小火車 <span class="tag buy">已購票</span></h3><p>09:02 トロッコ嵯峨 → トロッコ亀岡，約 09:25 抵達。</p></div>
+<div class="card"><h3>12/25 勝尾寺計程車 <span class="tag wait">待安排</span></h3><p>箕面萱野站上下山都搭計程車，不搭阪急巴士；車程約 15–30 分鐘，依路況。</p></div>
+<div class="card"><h3>12/28 南海 Rapi:t <span class="tag buy">已購票</span> <span class="tag wait">尚未劃位</span></h3><p>一般車廂，暫定 10:05 難波出發；班次以票券為準，建議劃相鄰雙人座。</p><a target="_blank" href="https://www.nankai.co.jp/tc_railway/access-timetable">南海官方時刻表 ↗</a></div></div>
+<div class="notice">伏見稻荷交通是 JR 車程約 5 分鐘＋下車後步行約 5 分鐘，兩段都需要。</div></section>
+<section id="food" class="page"><div class="head"><h2>美食預約</h2><p>餐廳預約、想吃品項與點餐備忘。</p></div>
+<div class="grid">
+<div class="card"><h3>牛樂亭 四条烏丸 <span class="tag ok">12/22 17:30 已訂位</span></h3><p>2 位｜京都</p><p>燒肉；原先指定品項清單待補回核對。</p></div>
+<div class="card"><h3>空蝉亭 <span class="tag ok">12/24 13:00 已訂位</span></h3><p>京都午餐；詳細想點品項待核對。</p></div>
+<div class="card"><h3>忍鬨 東心齋橋總本店 <span class="tag ok">12/24 18:30 已確認</span></h3><p>2 位｜大阪；燒肉，具體肉品尚未記錄。</p></div>
+<div class="card"><h3>牛舌檸檬 大阪本店 <span class="tag ok">12/26 12:00 已預約</span></h3><p><b>曾討論的套餐：</b></p><ul><li>「極み」厚切り牛たん焼定食｜¥3,780</li><li>「極み」厚切り牛たん焼＆A5黒毛和牛カルビ焼定食｜¥4,480</li></ul><p>A／B 尚未確認最後選擇；不點牛たんカレー。</p></div>
+<div class="card"><h3>GION GOZU 四条店｜12/23</h3><p>想吃口味：原味、焙茶、芝麻；實際供應以現場為準。</p></div>
+<div class="card"><h3>らーめん錦 翠｜12/23</h3><p>想吃：柚子抹茶ラーメン。</p></div>
+<div class="card"><h3>嵐山よしむら｜12/23</h3><p>午餐；具體點餐品項待核對。</p></div>
+<div class="card"><h3>すし酒場 さしす 梅田店｜12/25</h3><p>預計 14:00 午餐；星期五 14:00 開始營業，不接受訂位。</p></div>
+</div></section>
+<section id="notes" class="page"><div class="head"><h2>備忘清單</h2><p>勾選狀態保存在目前這台裝置的瀏覽器。</p></div><div class="grid">
+<div class="card"><h3>出發前準備</h3><ul class="checklist"><li><label><input type="checkbox">護照、機票、住宿資料</label></li><li><label><input type="checkbox">確認 HARUKA 票券操作</label></li><li><label><input type="checkbox">完成 Rapi:t 劃位</label></li><li><label><input type="checkbox">確認勝尾寺上下山計程車</label></li><li><label><input type="checkbox">確認餐廳營業及特別營業時間</label></li></ul></div>
+<div class="card"><h3>每日提醒</h3><ul class="checklist"><li><label><input type="checkbox">12/22 晚上買 12/23 早餐</label></li><li><label><input type="checkbox">12/24 晚上買 12/25 早餐</label></li><li><label><input type="checkbox">12/24 回京都飯店取行李</label></li><li><label><input type="checkbox">12/27 晚上整理回程行李</label></li><li><label><input type="checkbox">12/28 提早抵達關西機場</label></li></ul></div></div></section>
+</main>
+<script>
+const days=[["D1","12.22 TUE","京都"],["D2","12.23 WED","嵐山"],["D3","12.24 THU","京都・大阪"],["D4","12.25 FRI","大阪"],["D5","12.26 SAT","大阪"],["D6","12.27 SUN","自由"],["D7","12.28 MON","回程"]];
+const data=[
+[["08:05–11:35","搭乘中華航空 CI0156","桃園 TPE → 關西 KIX","航程約 3 小時 30 分"],["11:35–約12:45","抵達關西機場（KIX）","入境、領取行李、整理行李","預留約 70 分鐘"],["約12:45–13:10","前往 JR 車站","辦理 HARUKA 劃位","步行約 10–15 分鐘"],["13:14–約14:34","搭乘 HARUKA 26 號","關西機場 → 京都站","車程約 80 分鐘"],["約14:34–15:00","前往飯店、寄放行李","VIA INN 京都站八條口","步行約 3–5 分鐘"],["約15:00–16:30","伏見稻荷大社","京都站 → 稻荷站 JR 奈良線；稻荷站步行至神社","JR 車程約 5 分鐘、步行約 5 分鐘"],["17:30–約19:00","牛樂亭 四条烏丸","和牛燒肉｜2 位",""],["約19:00–19:40","Life 四条烏丸超市","採買零食、飲品、早餐",""],["約19:40–20:40","mina 京都・GU・UNIQLO","逛街購物",""],["約20:40–","返回飯店休息","VIA INN 京都站八條口",""]],
+[["09:02–09:25","嵯峨野觀光小火車","トロッコ嵯峨 → トロッコ亀岡","已購票；車程約 23 分鐘"],["約09:25–09:55","步行至 JR 馬堀站","トロッコ亀岡站 → 馬堀站","步行約 10 分鐘＋進站緩衝"],["約09:55–10:02","JR 嵯峨野線","馬堀 → 嵯峨嵐山","目標班次；車程約 7 分鐘，出發前核對"],["約10:20–10:50","嵐山竹林小徑","散步、拍照","步行"],["約10:50–11:40","天龍寺","庭園參觀","步行"],["11:40–12:20","渡月橋、古都芋本舗","散步、甜點","步行"],["約12:40–13:40","嵐山よしむら","午餐","依候位狀況"],["約13:40–14:30","前往下鴨神社","交通及轉乘依當日導航確認",""],["14:30–15:20","下鴨神社、相生社","參拜","步行"],["16:00–17:00","HARBS 大丸京都店","下午茶",""],["17:40–18:10","GION GOZU 四条店","原味、焙茶、芝麻","供應以現場為準"],["18:10–18:40","鳴門鯛焼本舖 祇園四条店","鯛魚燒",""],["晚餐","らーめん錦 翠","晚餐｜柚子抹茶ラーメン",""]],
+[["清晨","飯店退房準備","整理行李；櫃檯協助叫計程車","出發時間依人潮再決定"],["08:00 前","市川屋珈琲","抵達排隊；預留約 1 小時","候位時間不保證"],["約09:00–10:30","清水寺","參拜、拍照","依排隊與移動調整"],["約10:30–11:00","前往御金神社","交通依當日導航","步行／搭車時間待確認"],["11:00–11:40","御金神社","參拜、授與所","授與所約 10:00–16:00"],["13:00–約14:15","空蝉亭","午餐",""],["約14:15–14:35","步行至護王神社","空蝉亭 → 護王神社","步行約 15–20 分鐘"],["14:35–15:15","護王神社","參拜、御守／御朱印","授與所約 09:30–16:30"],["約15:15–15:45","返回京都站","前往飯店取行李","依當日導航"],["約15:45–16:10","京都飯店取行李","VIA INN 京都站八條口","不安排宅配"],["約16:10–17:00","京都 → 大阪","JR 至大阪站，再轉乘御堂筋線至心齋橋","JR 車程約 28–30 分鐘＋轉乘"],["18:30–20:30","忍鬨 東心齋橋總本店","晚餐｜2 位","最後點餐約 20:00"]],
+[["07:00","飯店出發","步行至心齋橋站","步行約 5 分鐘"],["約07:19–07:52","御堂筋線／北大阪急行直通","心齋橋 → 箕面萱野","目標班次；車程約 33 分鐘，出發前核對"],["約07:52–08:15","計程車上山","箕面萱野站 → 勝尾寺","車程約 15–30 分鐘"],["08:15–10:45","勝尾寺","參拜、拍照","停留約 2–2.5 小時"],["約10:45–11:05","計程車下山","勝尾寺 → 箕面萱野站","車程依路況；尚未預約"],["約11:15–11:40","北大阪急行／御堂筋線","箕面萱野 → 梅田","直通；班次出發前核對"],["11:40–12:15","鳴門鯛焼本舖 曾根崎店","鯛魚燒","營業時間待確認"],["12:15–12:35","露天神社（お初天神）","參拜","步行"],["12:35–14:00","SASHISU 梅田店","候位；星期五 14:00 開始營業","不接受訂位"],["14:00–15:00","すし酒場 さしす 梅田店","午餐","依候位狀況"],["15:00–17:15","梅田購物","Yodobashi、LINKS、Alpen、LUCUA","依想逛店家調整"],["約17:15–17:40","御堂筋線","梅田 → 天王寺","車程約 15–16 分鐘"],["17:40–19:00","天王寺公園／てんしば","散步；聖誕市集待公告","步行"],["19:00 之後","晚餐候選","吉次／力丸炉ばた焼 網兵衛","分店與營業時間出發前確認"]],
+[["09:30–11:30","心齋橋商圈購物","大丸、心齋橋筋商店街等","步行"],["11:30–12:00","前往餐廳","牛舌檸檬大阪本店","步行時間依實際位置"],["12:00–13:00","牛舌檸檬大阪本店","午餐","已預約"],["13:00–13:30","前往梅田","步行至心齋橋站，搭御堂筋線至梅田","電車約 6 分鐘＋步行候車"],["13:30–17:30","梅田購物","LUCUA、Grand Front、Yodobashi、LINKS、Alpen、ASICS、UNIQLO、GU","依購物節奏調整"],["17:30 之後","晚餐自由安排",""]],
+[["全天","自由活動","不安排固定景點",""],["晚上","整理行李","確認護照、機票、Rapi:t 車票及座位",""]],
+[["約09:15","飯店出發","步行至四ツ橋站","步行約 5 分鐘"],["約09:15–09:40","前往南海難波站","四つ橋線至難波，再步行轉乘","含步行及轉乘緩衝"],["約09:40–10:00","抵達南海難波站","確認月台及列車資訊","預留候車"],["暫定10:05","南海 Rapi:t","難波 → 關西機場","已購一般車廂；尚未劃位，班次以票券為準"],["約10:45–11:00","抵達關西機場","報到、托運及出境",""],["14:30–16:50","中華航空 CI0153","關西 KIX → 桃園 TPE","已確認航班"]]
+];
+
+function mapLink(title, desc){
+ const places=[
+  [/VIA INN 京都站八條口|京都飯店取行李|前往飯店、寄放行李|返回飯店休息/, "VIA INN Kyoto Station Hachijoguchi, Kyoto, Japan"],
+  [/VIA INN PRIME 心齋橋四橋|住宿｜VIA INN PRIME/, "VIA INN PRIME Shinsaibashi Yotsubashi, Osaka, Japan"],
+  [/伏見稻荷/, "Fushimi Inari Taisha, Kyoto, Japan"],
+  [/牛樂亭/, "牛樂亭 四条烏丸, Kyoto, Japan"],
+  [/Life 四条烏丸/, "ライフ 四条烏丸, Kyoto, Japan"],
+  [/mina 京都/, "mina Kyoto, Japan"],
+  [/嵯峨野觀光小火車|トロッコ嵯峨/, "Torokko Saga Station, Kyoto, Japan"],
+  [/JR 馬堀站/, "JR Umahori Station, Kyoto, Japan"],
+  [/JR 嵯峨野線/, "JR Saga-Arashiyama Station, Kyoto, Japan"],
+  [/嵐山竹林/, "Arashiyama Bamboo Grove, Kyoto, Japan"],
+  [/天龍寺/, "Tenryu-ji, Kyoto, Japan"],
+  [/渡月橋/, "Togetsukyo Bridge, Kyoto, Japan"],
+  [/古都芋本舗/, "古都芋本舗 嵐山, Kyoto, Japan"],
+  [/嵐山よしむら/, "嵐山よしむら, Kyoto, Japan"],
+  [/下鴨神社/, "Shimogamo Shrine, Kyoto, Japan"],
+  [/HARBS 大丸京都店/, "HARBS Daimaru Kyoto, Japan"],
+  [/GION GOZU/, "GION GOZU 四条店, Kyoto, Japan"],
+  [/鳴門鯛焼本舖 祇園/, "鳴門鯛焼本舗 祇園四条店, Kyoto, Japan"],
+  [/らーめん錦 翠/, "らーめん錦 翠, Kyoto, Japan"],
+  [/市川屋珈琲/, "市川屋珈琲, Kyoto, Japan"],
+  [/清水寺/, "Kiyomizu-dera, Kyoto, Japan"],
+  [/御金神社/, "Mikane Shrine, Kyoto, Japan"],
+  [/空蝉亭/, "空蝉亭, Kyoto, Japan"],
+  [/護王神社/, "Go-o Shrine, Kyoto, Japan"],
+  [/忍鬨/, "忍鬨 東心斎橋総本店, Osaka, Japan"],
+  [/勝尾寺/, "Katsuoji Temple, Osaka, Japan"],
+  [/箕面萱野/, "Minoh-kayano Station, Osaka, Japan"],
+  [/露天神社/, "露天神社 お初天神, Osaka, Japan"],
+  [/鳴門鯛焼本舖 曾根崎/, "鳴門鯛焼本舗 曾根崎店, Osaka, Japan"],
+  [/すし酒場 さしす/, "すし酒場 さしす 梅田店, Osaka, Japan"],
+  [/梅田購物/, "LUCUA Osaka, Japan"],
+  [/天王寺公園|てんしば/, "Tenshiba Tennoji Park, Osaka, Japan"],
+  [/牛舌檸檬/, "牛たんの檸檬 大阪本店, Osaka, Japan"],
+  [/心齋橋商圈/, "Shinsaibashi-suji Shopping Street, Osaka, Japan"],
+  [/南海難波站|南海 Rapi:t/, "Nankai Namba Station, Osaka, Japan"],
+  [/關西機場|關西 KIX/, "Kansai International Airport, Osaka, Japan"],
+  [/前往 JR 車站/, "Kansai Airport Station, Osaka, Japan"],
+  [/京都站/, "Kyoto Station, Kyoto, Japan"],
+  [/稻荷站/, "Inari Station, Kyoto, Japan"],
+  [/大阪站/, "Osaka Station, Osaka, Japan"],
+  [/心齋橋站/, "Shinsaibashi Station, Osaka, Japan"],
+  [/天王寺/, "Tennoji Station, Osaka, Japan"],
+  [/四ツ橋站/, "Yotsubashi Station, Osaka, Japan"]
+ ];
+ const found=places.find(([re])=>re.test(title));
+ if(!found) return title;
+ return `<a class="place-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(found[1])}">${title}</a>`;
+}
+
+const lodgingStarts=[null,["住宿｜VIA INN 京都站八條口","VIA INN 京都站八條口","當日出發起點",""],["住宿｜VIA INN 京都站八條口","VIA INN 京都站八條口","退房後前往二年坂",""],["住宿｜VIA INN PRIME 心齋橋四橋","VIA INN PRIME 心齋橋四橋","當日出發起點",""],["住宿｜VIA INN PRIME 心齋橋四橋","VIA INN PRIME 心齋橋四橋","當日出發起點",""],["住宿｜VIA INN PRIME 心齋橋四橋","VIA INN PRIME 心齋橋四橋","自由日出發起點",""],["住宿｜VIA INN PRIME 心齋橋四橋","VIA INN PRIME 心齋橋四橋","退房後前往南海難波站",""]];
+function eventIcon(title){
+ if(/住宿|飯店|ホテル|VIA INN/.test(title)) return `<svg viewBox="0 0 48 48"><path d="M6 39V14M6 30h36v9M10 30v-9h12a6 6 0 0 1 6 6v3M28 30v-7h8a6 6 0 0 1 6 6v1"/></svg>`;
+ if(/餐|午餐|晚餐|牛樂亭|空蝉亭|忍鬨|牛舌檸檬|HARBS|咖啡|拉麵|鯛焼|さしす|よしむら|GOZU/.test(title)) return `<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="currentColor" stroke="none"/><path d="M15 8v14M11 8v9a4 4 0 0 0 8 0V8M15 22v19M30 8v33M30 8c8 5 10 14 0 20" stroke="#fff" fill="none" stroke-width="3.2"/></svg>`;
+ if(/機場|航班|搭乘|HARUKA|JR|電車|Rapi|車站|前往|計程車|移動|返回|步行/.test(title)) return `<svg viewBox="0 0 48 48"><path d="M24 43S8 26 8 18a16 16 0 1 1 32 0c0 8-16 25-16 25Z"/><circle cx="24" cy="18" r="6"/></svg>`;
+ return `<svg viewBox="0 0 48 48"><path d="M10 8h24a6 6 0 0 1 6 6v22a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4V14a6 6 0 0 1 6-6M16 5v9M27 5v9M9 19h27M15 26h10M15 32h7"/></svg>`;
+}
+function renderDay(i){
+ let d=days[i];
+ const rows=[...data[i]];
+ if(i>0) rows.unshift(lodgingStarts[i]);
+ if(i===5){
+  return `<div class="day-summary"><div><div class="summary-kicker">DAY 6 · OSAKA</div><h3>自由安排的一天</h3><p>${d[1]} SUN · 不安排固定景點</p></div><div class="summary-metrics"><span>自由活動</span><span>彈性行程</span></div></div><div class="activity-list"><article class="activity-card"><div class="activity-icon">${eventIcon("住宿｜VIA INN PRIME 心齋橋四橋")}</div><div class="activity-body"><div class="activity-top"><h4>${mapLink("住宿｜VIA INN PRIME 心齋橋四橋","")}</h4></div><p>當日出發起點</p></div></article></div>`;
+ }
+ const count=rows.length;
+ const title=["抵達關西・京都・伏見稻荷","嵐山・下鴨神社・祇園","京都市區・移動至大阪","勝尾寺・梅田・天王寺","心齋橋・梅田購物","","大阪・關西機場・返台"][i];
+ return `<div class="day-summary"><div class="summary-top"><div><div class="summary-kicker">${d[1]} · ${d[2].toUpperCase()}</div><h3>${title}</h3><p>${count} 個行程項目</p></div><div class="summary-stamp">${d[0]}</div></div><div class="summary-metrics"><span><b>⌖</b> ${count} Stops</span><span><b>◷</b> Day Plan</span><span><b>↗</b> Maps</span></div></div><div class="activity-list">${rows.map(e=>`<article class="activity-card"><div class="activity-icon">${eventIcon(e[1])}</div><div class="activity-body"><div class="activity-top"><h4>${mapLink(e[1],e[2])}</h4><span class="time">${e[0]}</span></div><p>${e[2] ? `<p>${e[2]}</p>` : ""}${e[3] && e[3] !== "—" ? `<div class="trans">${e[3]}</div>` : ""}</div></article>`).join("")}</div>`;
+}
+function makeDays(){document.getElementById('daytabs').innerHTML=days.map((d,i)=>`<button class="day ${i===0?'active':''}" data-i="${i}"><b>${d[0]}</b><small>${d[1]}</small><small>${d[2]}</small></button>`).join('');document.querySelectorAll('.day').forEach(b=>b.onclick=()=>selectDay(+b.dataset.i))}
+function selectDay(i){document.querySelectorAll('.day').forEach(b=>b.classList.toggle('active',+b.dataset.i===i));document.getElementById('dayview').innerHTML=renderDay(i)}
+function openPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(id==='daily')selectDay(0);window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>openPage(b.dataset.page));makeDays();selectDay(0);
+document.querySelectorAll('input[type=checkbox]').forEach((x,i)=>{let k='keihan-check-'+i;x.checked=localStorage.getItem(k)==='1';x.onchange=()=>localStorage.setItem(k,x.checked?'1':'0')});
+</script></body></html>
